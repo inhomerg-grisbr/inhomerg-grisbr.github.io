@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Departamentos en renta · San Miguel Chapultepec y alrededores">
-<meta property="og:description" content="Gris Bienes Raíces · In Home RG — 9 departamentos en renta con estacionamiento, hasta $25,000 al mes.">
+<meta property="og:description" content="Gris Bienes Raíces · In Home RG — 10 departamentos en renta de 2 recámaras o más, con estacionamiento, hasta $25,000 al mes.">
 <meta property="og:image" content="https://inhomerg-grisbr.github.io/renta-smc/portada.png">
 <meta property="og:image:width" content="1800">
 <meta property="og:image:height" content="896">
@@ -112,9 +112,9 @@
   <div class="cv-in">
     <div class="cv-brand">GRIS BIENES RAÍCES · IN HOME RG</div>
     <h1>Departamentos en renta cerca de San Miguel Chapultepec</h1>
-    <div class="cv-crit"><span>Renta hasta $25,000 al mes</span><span>Con estacionamiento</span><span>De preferencia con elevador</span></div>
-    <div class="cv-zones">Alrededor de Gral. Antonio León, San Miguel Chapultepec · de 9 a 22 minutos caminando</div>
-    <div class="cv-stats"><div><b id="cA">9</b><small>departamentos<br>seleccionados</small></div><div><b>9</b><small>con<br>estacionamiento</small></div><div><b>6</b><small>con<br>elevador</small></div></div>
+    <div class="cv-crit"><span>Renta hasta $25,000 al mes</span><span>2 recámaras o más</span><span>Al menos 1 estacionamiento</span><span>De preferencia con elevador</span></div>
+    <div class="cv-zones">Alrededor de Gral. Antonio León, San Miguel Chapultepec · de 9 a 30 minutos caminando</div>
+    <div class="cv-stats"><div><b id="cA">10</b><small>departamentos<br>seleccionados</small></div><div><b>4</b><small>con 3<br>recámaras</small></div><div><b>2</b><small>con 2<br>estacionamientos</small></div><div><b>3</b><small>con<br>elevador</small></div></div>
     <div class="cv-by">Preparado por <b>Lic. Griselda Moreno Román</b> · Asesora inmobiliaria · 16 de diciembre de 2026</div>
     <div class="redes"><a href="https://wa.me/525534629998" target="_blank" rel="noopener">WhatsApp 55 3462 9998</a><a href="https://www.instagram.com/inhomerg.co/" target="_blank" rel="noopener">Instagram @inhomerg.co</a><a href="https://www.facebook.com/inhomerg.co" target="_blank" rel="noopener">Facebook In Home RG</a><a href="https://www.tiktok.com/@gris.bienesraices" target="_blank" rel="noopener">TikTok @gris.bienesraices</a><a href="https://inhomerg.com" target="_blank" rel="noopener">inhomerg.com</a></div>
     <div class="cv-fine">Rentas disponibles al 16 de diciembre de 2026, sujetas a confirmación de disponibilidad y precio.</div>
@@ -123,7 +123,7 @@
 <div class="bar"><div class="bar-in">
   <button class="tab on" data-t="A">Departamentos <small id="nA"></small></button><small id="nB" style="display:none"></small><span id="cB" style="display:none"></span>
   <a class="ctc" href="https://wa.me/525534629998" target="_blank" rel="noopener">Lic. Griselda Moreno Román · WhatsApp 55 3462 9998</a>
-  <select id="fa"><option value="">Todas las colonias</option><option>San Miguel Chapultepec</option><option>Tacubaya</option><option>Hipódromo Condesa</option><option>Condesa</option><option>Escandón</option></select>
+  <select id="fa"><option value="">Todas las colonias</option><option>San Miguel Chapultepec</option><option>Tacubaya</option><option>Daniel Garza</option><option>Escandón</option></select>
 </div></div>
 <div class="note" id="note"></div>
 <div class="note"><div class="how"><b>¿Cómo me dices cuáles te gustan?</b> En cada departamento toca <b>Me interesa</b> o <b>No me interesa</b> y, si quieres, escribe una nota corta (qué te gustó o por qué no). Al terminar, toca el botón verde <b>Enviar mis selecciones a Gris por WhatsApp</b>.</div></div>
@@ -142,8 +142,8 @@
 const $=s=>document.querySelector(s);
 const money=n=>'$'+Math.round(n).toLocaleString('es-MX');
 let DATA=null, tab='A', sortK=null, sortDir=1;
-let V={}; try{V=JSON.parse(localStorage.getItem('gris_sel_renta_smc')||'{}')}catch(e){V={}}
-const save=()=>{try{localStorage.setItem('gris_sel_renta_smc',JSON.stringify(V))}catch(e){} updSend();};
+let V={}; try{V=JSON.parse(localStorage.getItem('gris_sel_renta_smc_v2')||'{}')}catch(e){V={}}
+const save=()=>{try{localStorage.setItem('gris_sel_renta_smc_v2',JSON.stringify(V))}catch(e){} updSend();};
 const voteHTML=ref=>{const v=V[ref]||{};return `<div class="vote"><button class="vb si ${v.s==='si'?'on':''}" data-v="si" data-r="${ref}">♥ Me interesa</button><button class="vb no ${v.s==='no'?'on':''}" data-v="no" data-r="${ref}">✕ No me interesa</button></div><textarea class="nt" rows="1" data-r="${ref}" placeholder="Nota (opcional)">${(v.n||'').replace(/</g,'&lt;')}</textarea>`;};
 function updSend(){
   const all=[...(DATA?DATA.A:[]),...(DATA?DATA.B:[])]; const by=Object.fromEntries(all.map(x=>[x.ref,x]));
@@ -170,7 +170,7 @@ function rows(){
 }
 function render(){
   $('#note').textContent = tab==='A'
-   ? 'Todos con estacionamiento y renta de hasta $25,000 al mes. Toca la foto o “Ver fotos” para ver la galería de cada uno.'
+   ? 'Todos con 2 recámaras o más, estacionamiento y renta de hasta $25,000 al mes. Toca la foto o “Ver fotos” para ver la galería de cada uno.'
    : 'Misma zona y presupuesto, con 1 solo estacionamiento. Toca la foto para verla en grande.';
   $('#th').innerHTML='<tr>'+COLS[tab].map(([k,l])=>`<th data-k="${k}" class="${sortK===k?'sorted':''}">${l}${sortK===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')+'</tr>';
   const r=rows();
