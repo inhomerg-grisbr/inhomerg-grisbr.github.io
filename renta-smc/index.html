@@ -223,7 +223,7 @@ function drawMap(){ if(!window.L) return; const m=L.map('map',{scrollWheelZoom:f
  DATA.A.forEach((x,i)=>{const off=DATA.A.slice(0,i).filter(y=>Math.abs(y.lat-x.lat)<0.0003&&Math.abs(y.lng-x.lng)<0.0003).length; const p=[x.lat-off*0.00045,x.lng+off*0.0006]; pts.push(p);
   L.marker(p,{icon:L.divIcon({className:'',html:'<div class="pin">'+x.ref.slice(2)+'</div>',iconSize:null,iconAnchor:[12,12]})}).addTo(m).bindPopup('<b>'+x.ref+'</b> · '+x.dir+'<br>'+money(x.precio)+' al mes · '+x.pie+' a pie<br><a href="#'+x.ref+'">Ver fotos</a>');});
  m.fitBounds(pts,{padding:[30,30]}); }
-fetch('data.json').then(r=>r.json()).then(d=>{DATA=d; $('#nA').textContent='('+d.A.length+')'; $('#nB').textContent='('+d.B.length+')'; $('#cA').textContent=d.A.length; $('#cB').textContent=d.B.length; render(); route(); updSend(); try{drawMap()}catch(e){console.log(e)}})
+fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d; $('#nA').textContent='('+d.A.length+')'; $('#nB').textContent='('+d.B.length+')'; $('#cA').textContent=d.A.length; $('#cB').textContent=d.B.length; render(); route(); updSend(); try{drawMap()}catch(e){console.log(e)}})
  .catch(()=>{$('#tb').innerHTML='<tr><td>No se pudieron cargar los datos.</td></tr>';});
 </script>
 </body>
