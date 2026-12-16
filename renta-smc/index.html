@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Departamentos en renta · San Miguel Chapultepec y alrededores">
-<meta property="og:description" content="Gris Bienes Raíces · In Home RG — 7 departamentos en renta hasta $25,000 al mes.">
+<meta property="og:description" content="Gris Bienes Raíces · In Home RG — 9 departamentos en renta con estacionamiento, hasta $25,000 al mes.">
 <meta property="og:image" content="https://inhomerg-grisbr.github.io/renta-smc/portada.png">
 <meta property="og:image:width" content="1800">
 <meta property="og:image:height" content="896">
@@ -99,16 +99,22 @@
     .g-grid{grid-template-columns:1fr}
   }
   @media print{.bar,.btn,#gal{display:none!important}}
+  #map{height:420px;border-radius:12px;border:1px solid var(--line);margin:12px 0 6px}
+  .mapt{font-size:15px;font-weight:650;margin:16px 0 0}
+  .pin{background:#0f5c4a;color:#fff;border:2px solid #fff;border-radius:999px;font:700 12px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:5px 7px;box-shadow:0 2px 6px rgba(0,0,0,.35);white-space:nowrap}
+  .pin.o{background:#a5843f;font-size:12.5px}
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 </head>
 <body>
 <header class="cover">
   <div class="cv-in">
     <div class="cv-brand">GRIS BIENES RAÍCES · IN HOME RG</div>
     <h1>Departamentos en renta cerca de San Miguel Chapultepec</h1>
-    <div class="cv-crit"><span>Renta hasta $25,000 al mes</span><span>De 1 a 3 recámaras</span><span>Opciones con estacionamiento, elevador o servicios incluidos</span></div>
-    <div class="cv-zones">San Miguel Chapultepec y Tacubaya, a pocas cuadras — Miguel Hidalgo</div>
-    <div class="cv-stats"><div><b id="cA">7</b><small>departamentos<br>seleccionados</small></div><div><b>4</b><small>en San Miguel<br>Chapultepec</small></div><div><b>3</b><small>con<br>estacionamiento</small></div></div>
+    <div class="cv-crit"><span>Renta hasta $25,000 al mes</span><span>Con estacionamiento</span><span>De preferencia con elevador</span></div>
+    <div class="cv-zones">Alrededor de Gral. Antonio León, San Miguel Chapultepec · de 9 a 22 minutos caminando</div>
+    <div class="cv-stats"><div><b id="cA">9</b><small>departamentos<br>seleccionados</small></div><div><b>9</b><small>con<br>estacionamiento</small></div><div><b>6</b><small>con<br>elevador</small></div></div>
     <div class="cv-by">Preparado por <b>Lic. Griselda Moreno Román</b> · Asesora inmobiliaria · 16 de diciembre de 2026</div>
     <div class="redes"><a href="https://wa.me/525534629998" target="_blank" rel="noopener">WhatsApp 55 3462 9998</a><a href="https://www.instagram.com/inhomerg.co/" target="_blank" rel="noopener">Instagram @inhomerg.co</a><a href="https://www.facebook.com/inhomerg.co" target="_blank" rel="noopener">Facebook In Home RG</a><a href="https://www.tiktok.com/@gris.bienesraices" target="_blank" rel="noopener">TikTok @gris.bienesraices</a><a href="https://inhomerg.com" target="_blank" rel="noopener">inhomerg.com</a></div>
     <div class="cv-fine">Rentas disponibles al 16 de diciembre de 2026, sujetas a confirmación de disponibilidad y precio.</div>
@@ -117,11 +123,11 @@
 <div class="bar"><div class="bar-in">
   <button class="tab on" data-t="A">Departamentos <small id="nA"></small></button><small id="nB" style="display:none"></small><span id="cB" style="display:none"></span>
   <a class="ctc" href="https://wa.me/525534629998" target="_blank" rel="noopener">Lic. Griselda Moreno Román · WhatsApp 55 3462 9998</a>
-  <select id="fa"><option value="">Todas las colonias</option><option>San Miguel Chapultepec</option><option>Tacubaya</option></select>
+  <select id="fa"><option value="">Todas las colonias</option><option>San Miguel Chapultepec</option><option>Tacubaya</option><option>Hipódromo Condesa</option><option>Condesa</option><option>Escandón</option></select>
 </div></div>
 <div class="note" id="note"></div>
 <div class="note"><div class="how"><b>¿Cómo me dices cuáles te gustan?</b> En cada departamento toca <b>Me interesa</b> o <b>No me interesa</b> y, si quieres, escribe una nota corta (qué te gustó o por qué no). Al terminar, toca el botón verde <b>Enviar mis selecciones a Gris por WhatsApp</b>.</div></div>
-<main><table><thead id="th"></thead><tbody id="tb"></tbody></table></main>
+<main><div class="mapt">Mapa · ★ Gral. Antonio León y los departamentos numerados</div><div id="map"></div><table><thead id="th"></thead><tbody id="tb"></tbody></table></main>
 
 <footer class="ft"><div class="ft-in"><div class="ft-b">GRIS BIENES RAÍCES · IN HOME RG</div><div><b>Lic. Griselda Moreno Román</b> · Asesora inmobiliaria</div><div class="redes"><a href="https://wa.me/525534629998" target="_blank" rel="noopener">WhatsApp 55 3462 9998</a><a href="https://www.instagram.com/inhomerg.co/" target="_blank" rel="noopener">Instagram @inhomerg.co</a><a href="https://www.facebook.com/inhomerg.co" target="_blank" rel="noopener">Facebook In Home RG</a><a href="https://www.tiktok.com/@gris.bienesraices" target="_blank" rel="noopener">TikTok @gris.bienesraices</a><a href="https://inhomerg.com" target="_blank" rel="noopener">inhomerg.com</a></div></div></footer>
 <div id="gal">
@@ -154,7 +160,7 @@ function updSend(){
 }
 
 const COLS={
- A:[['ref','Ref.'],['img',''],['col','Colonia'],['dir','Calle'],['precio','Renta mensual'],['mant','Mant. mensual'],['m2','m²'],['dist','Rec / Baños / Est.'],['piso','Piso'],['antig','Antigüedad'],['ex','Destacados'],['go','Ver / opinar']],
+ A:[['ref','Ref.'],['img',''],['col','Colonia'],['dir','Calle'],['pie','A pie de Antonio León'],['precio','Renta mensual'],['mant','Mant. mensual'],['m2','m²'],['dist','Rec / Baños / Est.'],['elev','Elevador'],['piso','Piso'],['antig','Antigüedad'],['ex','Destacados'],['go','Ver / opinar']],
  B:[['ref','Ref.'],['img',''],['alc','Alcaldía'],['col','Colonia'],['dir','Dirección'],['precio','Precio'],['m2','m²'],['ppm','$/m²'],['dist','Rec / Baños / Est.'],['antig','Antigüedad'],['mant','Mant. mensual'],['go','Ver / opinar']]};
 function rows(){
   let r=(DATA[tab]||[]).map(x=>({...x,ppm:x.m2?x.precio/x.m2:null}));
@@ -164,7 +170,7 @@ function rows(){
 }
 function render(){
   $('#note').textContent = tab==='A'
-   ? 'Todos con renta de hasta $25,000 al mes. Toca la foto o “Ver fotos” para ver la galería de cada uno.'
+   ? 'Todos con estacionamiento y renta de hasta $25,000 al mes. Toca la foto o “Ver fotos” para ver la galería de cada uno.'
    : 'Misma zona y presupuesto, con 1 solo estacionamiento. Toca la foto para verla en grande.';
   $('#th').innerHTML='<tr>'+COLS[tab].map(([k,l])=>`<th data-k="${k}" class="${sortK===k?'sorted':''}">${l}${sortK===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')+'</tr>';
   const r=rows();
@@ -177,7 +183,7 @@ function render(){
       precio:`<td class="price">${money(x.precio)}</td>`, m2:`<td class="num">${x.m2?x.m2+' m²':'—'}</td>`,
       ppm:`<td class="num">${x.ppm?money(x.ppm):'—'}</td>`,
       dist:`<td class="num">${tab==='A'?x.dist:'2 / 2 / 1'}</td>`,
-      antig:`<td>${x.antig||'—'}</td>`, piso:`<td>${x.piso||'—'}</td>`,
+      antig:`<td>${x.antig||'—'}</td>`, pie:`<td class="num">${x.pie}</td>`, elev:`<td>${x.elev}</td>`, piso:`<td>${x.piso||'—'}</td>`,
       mant:`<td class="num">${x.mant? (typeof x.mant==='number'?money(x.mant):x.mant):'—'}</td>`,
       ex:`<td class="ex">${(x.extras||[]).slice(0,3).join(' · ')}</td>`,
       go:`<td><a class="btn" href="#${x.ref}">${tab==='A'?'Ver fotos ('+x.fotos.length+')':'Ver foto'}</a>${voteHTML(x.ref)}</td>`};
@@ -189,7 +195,7 @@ function openGal(ref){
   const x=all.find(y=>y.ref===ref); if(!x) return closeGal();
   $('#gT').textContent=x.ref+' · '+x.dir+', '+x.col;
   $('#gS').textContent=money(x.precio)+' al mes'+(x.m2?' · '+x.m2+' m²':'')+' · '+(x.t==='A'?x.dist:'2 / 2 / 1')+' (rec / baños / est.)';
-  const det=[x.antig&&x.antig!=='—'&&('Antigüedad: '+x.antig), x.piso&&x.piso!=='—'&&('Piso: '+x.piso), x.mant&&('Mantenimiento: '+(typeof x.mant==='number'?money(x.mant)+' al mes':x.mant))].filter(Boolean).join(' · ');
+  const det=[x.pie&&(x.pie+' caminando de Gral. Antonio León'), x.elev&&('Elevador: '+x.elev), x.antig&&x.antig!=='—'&&('Antigüedad: '+x.antig), x.piso&&x.piso!=='—'&&('Piso: '+x.piso), x.mant&&('Mantenimiento: '+(typeof x.mant==='number'?money(x.mant)+' al mes':x.mant))].filter(Boolean).join(' · ');
   $('#gI').innerHTML=det+((x.extras&&x.extras.length)?'<ul>'+x.extras.map(e=>'<li>'+e+'</li>').join('')+'</ul>':'');
   const imgs=x.t==='A'?x.fotos:[x.img];
   $('#gV').innerHTML=voteHTML(x.ref);
@@ -210,7 +216,14 @@ $('#fa').onchange=render;
 document.addEventListener('input',e=>{const t=e.target.closest('.nt'); if(t){const r=t.dataset.r; V[r]=V[r]||{}; V[r].n=t.value.slice(0,200); save(); document.querySelectorAll('.nt[data-r="'+r+'"]').forEach(o=>{if(o!==t)o.value=t.value});}});
 document.addEventListener('change',e=>{if(e.target.closest('.nt')) render();});
 window.addEventListener('hashchange',route);
-fetch('data.json').then(r=>r.json()).then(d=>{DATA=d; $('#nA').textContent='('+d.A.length+')'; $('#nB').textContent='('+d.B.length+')'; $('#cA').textContent=d.A.length; $('#cB').textContent=d.B.length; render(); route(); updSend();})
+function drawMap(){ if(!window.L) return; const m=L.map('map',{scrollWheelZoom:false});
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);
+ const O=[19.413918,-99.185784]; const pts=[O];
+ L.marker(O,{icon:L.divIcon({className:'',html:'<div class="pin o">★ Gral. Antonio León</div>',iconSize:null,iconAnchor:[20,12]})}).addTo(m);
+ DATA.A.forEach((x,i)=>{const off=DATA.A.slice(0,i).filter(y=>Math.abs(y.lat-x.lat)<0.0003&&Math.abs(y.lng-x.lng)<0.0003).length; const p=[x.lat-off*0.00045,x.lng+off*0.0006]; pts.push(p);
+  L.marker(p,{icon:L.divIcon({className:'',html:'<div class="pin">'+x.ref.slice(2)+'</div>',iconSize:null,iconAnchor:[12,12]})}).addTo(m).bindPopup('<b>'+x.ref+'</b> · '+x.dir+'<br>'+money(x.precio)+' al mes · '+x.pie+' a pie<br><a href="#'+x.ref+'">Ver fotos</a>');});
+ m.fitBounds(pts,{padding:[30,30]}); }
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d; $('#nA').textContent='('+d.A.length+')'; $('#nB').textContent='('+d.B.length+')'; $('#cA').textContent=d.A.length; $('#cB').textContent=d.B.length; render(); route(); updSend(); try{drawMap()}catch(e){console.log(e)}})
  .catch(()=>{$('#tb').innerHTML='<tr><td>No se pudieron cargar los datos.</td></tr>';});
 </script>
 </body>
