@@ -171,7 +171,7 @@ function updSend(){
 }
 
 const COLS={
- A:[['ref','Ref.'],['img',''],['col','Colonia'],['dir','Calle'],['pie','Distancia a Antonio León'],['precio','Renta mensual'],['mant','Mant. mensual'],['m2','m²'],['dist','Rec / Baños / Est.'],['elev','Elevador'],['piso','Piso'],['antig','Antigüedad'],['ex','Destacados'],['ase','Asesor / contacto'],['go','Ver / opinar']],
+ A:[['ref','Ref.'],['img',''],['col','Colonia'],['dir','Calle'],['pie','Distancia a Antonio León'],['precio','Renta mensual'],['mant','Mant. mensual'],['m2','m²'],['dist','Rec / Baños / Est.'],['elev','Elevador'],['piso','Piso'],['antig','Antigüedad'],['ex','Destacados'],['ase','Contacto'],['go','Ver / opinar']],
  B:[['ref','Ref.'],['img',''],['alc','Alcaldía'],['col','Colonia'],['dir','Dirección'],['precio','Precio'],['m2','m²'],['ppm','$/m²'],['dist','Rec / Baños / Est.'],['antig','Antigüedad'],['mant','Mant. mensual'],['go','Ver / opinar']]};
 function rows(){
   let r=(DATA[tab]||[]).map(x=>({...x,ppm:x.m2?x.precio/x.m2:null}));

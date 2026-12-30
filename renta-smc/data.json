@@ -1,6 +1,47 @@
 {
  "A": [
   {
+   "col": "San Pedro de los Pinos",
+   "dir": "Calle 23",
+   "precio": 23800,
+   "mant": null,
+   "m2": 67,
+   "dist": "2 / 1 / 1",
+   "antig": "20 años",
+   "piso": "—",
+   "elev": "Sí",
+   "lat": 19.3868966,
+   "lng": -99.1841514,
+   "extras": [
+    "⭐ Recomendada",
+    "Mantenimiento incluido en la renta",
+    "Departamento exterior",
+    "Elevador y vigilancia 24 h, los 365 días",
+    "Permite mascotas",
+    "Cajón de estacionamiento no fijo",
+    "Cerca de Parque Miraflores y Metro San Antonio"
+   ],
+   "asesor": "Coordina tu visita: Lic. Griselda Moreno (In Home RG)",
+   "tel": "55 3462 9998",
+   "ref": "N-07",
+   "fotos": [
+    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647740172.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647740172.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647739988.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647739988.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647740060.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647740060.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647739966.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647739966.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647740219.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647740219.jpg"
+   ],
+   "pie": "3.0 km",
+   "aviso": "",
+   "codigo": "151857582",
+   "contacto": ""
+  },
+  {
    "col": "San Miguel Chapultepec",
    "dir": "Gob. José Guadalupe Covarrubias",
    "precio": 23800,
@@ -18,7 +59,7 @@
     "Sala con chimenea",
     "Recámaras con clóset"
    ],
-   "asesor": "Tu Gurú Inmobiliario · Javier Mosso",
+   "asesor": "Javier Mosso · Tu Gurú Inmobiliario",
    "tel": "55 6126 0866",
    "ref": "N-01",
    "fotos": [
@@ -34,121 +75,9 @@
     "https://img10.naventcdn.com/avisos/18/01/48/71/75/51/720x532/1583128213.jpg"
    ],
    "pie": "0.8 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-renta-departamento-en-san-miguel-chapultepec-148717551.html",
+   "aviso": "",
    "codigo": "148717551",
-   "contacto": ""
-  },
-  {
-   "col": "Tacubaya",
-   "dir": "Privada Antonio Maceo",
-   "precio": 22500,
-   "mant": 2000,
-   "m2": 64,
-   "dist": "2 / 2 / 1",
-   "antig": "3 años",
-   "piso": "—",
-   "elev": "Sí",
-   "lat": 19.40585,
-   "lng": -99.18475,
-   "extras": [
-    "Incluye agua, gas, luz y cable",
-    "Acepta mascotas",
-    "Seguridad 24 h, roof garden y asadores",
-    "Un baño dentro de cada recámara",
-    "Estacionamiento con costo adicional"
-   ],
-   "asesor": "Homie",
-   "tel": "55 6943 7235",
-   "ref": "N-02",
-   "fotos": [
-    "f/R-03-1.jpg",
-    "f/R-03-2.jpg",
-    "f/R-03-3.jpg",
-    "f/R-03-4.jpg",
-    "f/R-03-5.jpg",
-    "f/R-03-6.jpg"
-   ],
-   "pie": "0.9 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-departamento-de-2-habitaciones-con-bano-dentro-de-cada-141646154.html",
-   "codigo": "141646154",
-   "contacto": ""
-  },
-  {
-   "col": "Escandón",
-   "dir": "Sindicalismo 138",
-   "precio": 18000,
-   "mant": 500,
-   "m2": 98,
-   "dist": "2 / 2 / 2",
-   "antig": "10 años",
-   "piso": "1",
-   "elev": "No (es primer piso)",
-   "lat": 19.4013309,
-   "lng": -99.1735287,
-   "extras": [
-    "Primer piso, sin depender de elevador",
-    "Seguridad 24 h",
-    "2 cajones de estacionamiento",
-    "Mucha luz natural y área de TV",
-    "Recámara principal con clóset y baño"
-   ],
-   "asesor": "Abraham Rincón (dueño directo)",
-   "tel": "55 2205 9175",
-   "contacto": "Trato directo con el dueño",
-   "ref": "N-03",
-   "fotos": [
-    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865573.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865573.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865568.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865568.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865564.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865564.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865563.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865563.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865567.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865567.jpg"
-   ],
-   "pie": "1.9 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclappa-departamento-en-renta-ubicacion-seguridad-151949457.html",
-   "codigo": "151949457"
-  },
-  {
-   "col": "Escandón",
-   "dir": "Mutualismo 79",
-   "precio": 23000,
-   "mant": null,
-   "m2": 75,
-   "dist": "2 / 1½ / 1",
-   "antig": "15 años",
-   "piso": "2",
-   "elev": "Sí",
-   "lat": 19.4009337,
-   "lng": -99.1725588,
-   "extras": [
-    "Piso 2 con elevador",
-    "Seguridad privada 24 h con caseta",
-    "Clósets, cocina integral y medio baño de visitas",
-    "Disponibilidad inmediata"
-   ],
-   "asesor": "Mary Paz Martínez",
-   "tel": "55 1597 1308",
-   "ref": "N-04",
-   "fotos": [
-    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859926.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859926.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859923.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859923.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859922.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859922.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859918.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859918.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859924.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859924.jpg"
-   ],
-   "pie": "2.0 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-departamento-de-75-m-sup2--con-2-recamaras-en-renta-en-151515626.html",
-   "codigo": "151515626",
-   "contacto": ""
+   "contacto": "Trato directo con el asesor"
   },
   {
    "col": "Escandón",
@@ -184,86 +113,9 @@
     "https://img10.naventcdn.com/avisos/18/01/51/78/99/54/720x532/1646395459.jpg"
    ],
    "pie": "1.9 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-departamento-en-renta-en-escandon-151789954.html",
+   "aviso": "",
    "codigo": "151789954",
-   "contacto": ""
-  },
-  {
-   "col": "San Pedro de los Pinos",
-   "dir": "Av. Patriotismo",
-   "precio": 20200,
-   "mant": null,
-   "m2": 84,
-   "dist": "2 / 2 / 2",
-   "antig": "—",
-   "piso": "—",
-   "elev": "Sí",
-   "lat": 19.393463,
-   "lng": -99.1818707,
-   "extras": [
-    "2 lugares de estacionamiento",
-    "Elevador, lobby y seguridad",
-    "Roof garden, asadores y área de juegos",
-    "Cerca del Metro San Pedro de los Pinos"
-   ],
-   "asesor": "Homie",
-   "tel": "55 6943 7235",
-   "ref": "N-06",
-   "fotos": [
-    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065226.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065226.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065221.jpg",
-    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065221.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065229.jpg",
-    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065229.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065230.jpg",
-    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065230.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065232.jpg",
-    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065232.jpg"
-   ],
-   "pie": "2.3 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-departamento-en-renta-con-2-recamaras-y-2-lugares-de-64797289.html",
-   "codigo": "64797289",
-   "contacto": ""
-  },
-  {
-   "col": "San Pedro de los Pinos",
-   "dir": "Calle 23",
-   "precio": 23800,
-   "mant": null,
-   "m2": 67,
-   "dist": "2 / 1 / 1",
-   "antig": "20 años",
-   "piso": "—",
-   "elev": "Sí",
-   "lat": 19.3868966,
-   "lng": -99.1841514,
-   "extras": [
-    "Departamento exterior",
-    "Elevador y vigilancia 24 h, los 365 días",
-    "Permite mascotas",
-    "Cajón de estacionamiento no fijo",
-    "Cerca de Parque Miraflores y Metro San Antonio"
-   ],
-   "asesor": "RE/MAX Toledo",
-   "tel": "55 1887 2290",
-   "ref": "N-07",
-   "fotos": [
-    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647740172.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647740172.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647739988.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647739988.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647740060.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647740060.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647739966.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647739966.jpg",
-    "https://img10.naventcdn.com/avisos/resize/18/01/51/85/75/82/720x532/1647740219.jpg",
-    "https://img10.naventcdn.com/avisos/18/01/51/85/75/82/720x532/1647740219.jpg"
-   ],
-   "pie": "3.0 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-departamento-en-renta-en-san-pedro-de-los-pinos-4-151857582.html",
-   "codigo": "151857582",
-   "contacto": ""
+   "contacto": "Trato directo con el asesor"
   },
   {
    "col": "San Pedro de los Pinos",
@@ -284,7 +136,7 @@
     "Recámara principal con baño y dos clósets",
     "Acepta mascotas"
    ],
-   "asesor": "Business Property",
+   "asesor": "Eloina · Business Property",
    "tel": "55 7812 0432",
    "ref": "N-08",
    "fotos": [
@@ -300,8 +152,158 @@
     "https://img10.naventcdn.com/avisos/18/01/51/85/50/06/720x532/1647689528.jpg"
    ],
    "pie": "2.5 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-departamento-en-renta-en-san-pedro-de-los-pinos-151855006.html",
+   "aviso": "",
    "codigo": "151855006",
+   "contacto": "Trato directo con la asesora"
+  },
+  {
+   "col": "Tacubaya",
+   "dir": "Privada Antonio Maceo",
+   "precio": 22500,
+   "mant": 2000,
+   "m2": 64,
+   "dist": "2 / 2 / 1",
+   "antig": "3 años",
+   "piso": "—",
+   "elev": "Sí",
+   "lat": 19.40585,
+   "lng": -99.18475,
+   "extras": [
+    "Incluye agua, gas, luz y cable",
+    "Acepta mascotas",
+    "Seguridad 24 h, roof garden y asadores",
+    "Un baño dentro de cada recámara",
+    "Estacionamiento con costo adicional"
+   ],
+   "asesor": "Coordina tu visita: Lic. Griselda Moreno (In Home RG)",
+   "tel": "55 3462 9998",
+   "ref": "N-02",
+   "fotos": [
+    "f/R-03-1.jpg",
+    "f/R-03-2.jpg",
+    "f/R-03-3.jpg",
+    "f/R-03-4.jpg",
+    "f/R-03-5.jpg",
+    "f/R-03-6.jpg"
+   ],
+   "pie": "0.9 km",
+   "aviso": "",
+   "codigo": "141646154",
+   "contacto": ""
+  },
+  {
+   "col": "Escandón",
+   "dir": "Sindicalismo 138",
+   "precio": 18000,
+   "mant": 500,
+   "m2": 98,
+   "dist": "2 / 2 / 2",
+   "antig": "10 años",
+   "piso": "1",
+   "elev": "No (es primer piso)",
+   "lat": 19.4013309,
+   "lng": -99.1735287,
+   "extras": [
+    "Primer piso, sin depender de elevador",
+    "Seguridad 24 h",
+    "2 cajones de estacionamiento",
+    "Mucha luz natural y área de TV",
+    "Recámara principal con clóset y baño"
+   ],
+   "asesor": "Coordina tu visita: Lic. Griselda Moreno (In Home RG)",
+   "tel": "55 3462 9998",
+   "contacto": "",
+   "ref": "N-03",
+   "fotos": [
+    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865573.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865573.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865568.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865568.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865564.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865564.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865563.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865563.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/94/94/57/720x532/1649865567.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/94/94/57/720x532/1649865567.jpg"
+   ],
+   "pie": "1.9 km",
+   "aviso": "",
+   "codigo": "151949457"
+  },
+  {
+   "col": "Escandón",
+   "dir": "Mutualismo 79",
+   "precio": 23000,
+   "mant": null,
+   "m2": 75,
+   "dist": "2 / 1½ / 1",
+   "antig": "15 años",
+   "piso": "2",
+   "elev": "Sí",
+   "lat": 19.4009337,
+   "lng": -99.1725588,
+   "extras": [
+    "Piso 2 con elevador",
+    "Seguridad privada 24 h con caseta",
+    "Clósets, cocina integral y medio baño de visitas",
+    "Disponibilidad inmediata"
+   ],
+   "asesor": "Coordina tu visita: Lic. Griselda Moreno (In Home RG)",
+   "tel": "55 3462 9998",
+   "ref": "N-04",
+   "fotos": [
+    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859926.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859926.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859923.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859923.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859922.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859922.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859918.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859918.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/01/51/51/56/26/720x532/1640859924.jpg",
+    "https://img10.naventcdn.com/avisos/18/01/51/51/56/26/720x532/1640859924.jpg"
+   ],
+   "pie": "2.0 km",
+   "aviso": "",
+   "codigo": "151515626",
+   "contacto": ""
+  },
+  {
+   "col": "San Pedro de los Pinos",
+   "dir": "Av. Patriotismo",
+   "precio": 20200,
+   "mant": null,
+   "m2": 84,
+   "dist": "2 / 2 / 2",
+   "antig": "—",
+   "piso": "—",
+   "elev": "Sí",
+   "lat": 19.393463,
+   "lng": -99.1818707,
+   "extras": [
+    "2 lugares de estacionamiento",
+    "Elevador, lobby y seguridad",
+    "Roof garden, asadores y área de juegos",
+    "Cerca del Metro San Pedro de los Pinos"
+   ],
+   "asesor": "Coordina tu visita: Lic. Griselda Moreno (In Home RG)",
+   "tel": "55 3462 9998",
+   "ref": "N-06",
+   "fotos": [
+    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065226.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065226.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065221.jpg",
+    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065221.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065229.jpg",
+    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065229.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065230.jpg",
+    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065230.jpg",
+    "https://img10.naventcdn.com/avisos/resize/18/00/64/79/72/89/720x532/1647065232.jpg",
+    "https://img10.naventcdn.com/avisos/18/00/64/79/72/89/720x532/1647065232.jpg"
+   ],
+   "pie": "2.3 km",
+   "aviso": "",
+   "codigo": "64797289",
    "contacto": ""
   },
   {
@@ -323,8 +325,8 @@
     "A 3 cuadras del Metro San Pedro de los Pinos",
     "Requisito: ingresos de más de $75,000 al mes"
    ],
-   "asesor": "City Inmobiliaria",
-   "tel": "55 7137 9802",
+   "asesor": "Coordina tu visita: Lic. Griselda Moreno (In Home RG)",
+   "tel": "55 3462 9998",
    "ref": "N-09",
    "fotos": [
     "https://img10.naventcdn.com/avisos/18/01/51/78/77/40/720x532/1646351748.jpg",
@@ -339,7 +341,7 @@
     "https://img10.naventcdn.com/avisos/18/01/51/78/77/40/720x532/1646351753.jpg"
    ],
    "pie": "2.2 km",
-   "aviso": "https://www.inmuebles24.com/propiedades/clasificado/alclapin-renta-precioso-departamento-de-2-rec-y-2-banos-en-col.-151787740.html",
+   "aviso": "",
    "codigo": "151787740",
    "contacto": ""
   }
