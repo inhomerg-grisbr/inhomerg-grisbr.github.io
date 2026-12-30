@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Departamentos en renta · San Miguel Chapultepec y alrededores">
-<meta property="og:description" content="Gris Bienes Raíces · In Home RG — 9 departamentos en renta de 2 recámaras con estacionamiento, con elevador o en piso bajo, hasta $25,000 al mes. Actualizado al 29 de diciembre de 2026.">
+<meta property="og:description" content="Gris Bienes Raíces · In Home RG — 9 departamentos en renta de 2 recámaras con estacionamiento, con elevador o en piso bajo, hasta $25,000 al mes. Actualizado al 30 de diciembre de 2026.">
 <meta property="og:image" content="https://inhomerg-grisbr.github.io/renta-smc/portada.png">
 <meta property="og:image:width" content="1800">
 <meta property="og:image:height" content="896">
@@ -125,9 +125,9 @@
     <div class="cv-crit"><span>Renta hasta $25,000 al mes</span><span>2 recámaras</span><span>1 estacionamiento o más</span><span>Con elevador o en piso bajo</span><span>Edificios con vigilancia</span></div>
     <div class="cv-zones">San Miguel Chapultepec, Tacubaya, Escandón y San Pedro de los Pinos · a menos de 3 km de Gral. Antonio León</div>
     <div class="cv-stats"><div><b id="cA">9</b><small>departamentos<br>seleccionados</small></div><div><b id="sE">6</b><small>con<br>elevador</small></div><div><b id="sN">2</b><small>edificios<br>a estrenar</small></div><div><b id="s2">2</b><small>con 2<br>estacionamientos</small></div></div>
-    <div class="cv-by">Preparado por <b>Lic. Griselda Moreno Román</b> · Asesora inmobiliaria · Actualizado el 29 de diciembre de 2026</div>
+    <div class="cv-by">Preparado por <b>Lic. Griselda Moreno Román</b> · Asesora inmobiliaria · Actualizado el 30 de diciembre de 2026</div>
     <div class="redes"><a href="https://wa.me/525534629998" target="_blank" rel="noopener">WhatsApp 55 3462 9998</a><a href="https://www.instagram.com/inhomerg.co/" target="_blank" rel="noopener">Instagram @inhomerg.co</a><a href="https://www.facebook.com/inhomerg.co" target="_blank" rel="noopener">Facebook In Home RG</a><a href="https://www.tiktok.com/@gris.bienesraices" target="_blank" rel="noopener">TikTok @gris.bienesraices</a><a href="https://inhomerg.com" target="_blank" rel="noopener">inhomerg.com</a></div>
-    <div class="cv-fine">Rentas publicadas al 29 de diciembre de 2026, sujetas a confirmación de disponibilidad y precio con cada asesor.</div>
+    <div class="cv-fine">Rentas publicadas al 30 de diciembre de 2026, sujetas a confirmación de disponibilidad y precio.</div>
   </div>
 </header>
 <div class="bar"><div class="bar-in">
@@ -181,7 +181,7 @@ function rows(){
 }
 function render(){
   $('#note').textContent = tab==='A'
-   ? 'Todos con 2 recámaras, estacionamiento y renta de hasta $25,000 al mes, con elevador o en piso bajo. Toca la foto o “Ver fotos” para ver la galería; en cada uno está el contacto del asesor que lo ofrece.'
+   ? 'Todos con 2 recámaras, estacionamiento y renta de hasta $25,000 al mes, con elevador o en piso bajo. Toca la foto o “Ver fotos” para ver la galería; en cada uno viene con quién coordinar la visita.'
    : 'Misma zona y presupuesto, con 1 solo estacionamiento. Toca la foto para verla en grande.';
   $('#th').innerHTML='<tr>'+COLS[tab].map(([k,l])=>`<th data-k="${k}" class="${sortK===k?'sorted':''}">${l}${sortK===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')+'</tr>';
   const r=rows();
